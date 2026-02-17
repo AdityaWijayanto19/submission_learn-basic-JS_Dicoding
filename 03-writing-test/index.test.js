@@ -11,5 +11,5 @@ test("Menjumlahkan dua angka negatif", () => {
 });
 
 test(("Melihat tipe data pada result"), () => {
-  assert.strictEqual(typeof result, 'number');
+  assert.strictEqual(typeof sum(2, 3), 'number');
 });
